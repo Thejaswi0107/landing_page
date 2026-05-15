@@ -1,4 +1,3 @@
-// components/UserProfileCard.js
 import React, { useState } from "react";
 import "./UserProfileCard.css";
 

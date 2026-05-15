@@ -1,16 +1,14 @@
-// App.js
 import UserProfileCard from "./components/UserProfileCard";
 import "./App.css";
 
 function App() {
   const userData = {
     profileImage:
-      "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
+      "https://static01.nyt.com/images/2022/11/15/realestate/16garden01/oakImage-1668536396627-videoSixteenByNine3000.jpg",
     name: "Thejaswi",
-    role: "Frontend Developer",
-    bio: "Passionate about building clean and responsive web applications using React.",
+    role: "Associate Software Engineer",
+    bio: "I’m an Associate Software Engineer who’s always learning and adapting",
   };
-
   return (
     <div className="app">
       <UserProfileCard user={userData} />
